@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | The Bake Smith</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <i class="fas fa-cookie-bite cookie-spin cookie-loader"></i>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/Logo.png" alt="The Bake Smith">
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="custom-cake.html">Custom Cake</a>
+                <a href="index.html#occasions">Occasions</a>
+                <a href="index.html#gallery">Gallery</a>
+                <a href="about.html">About</a>
+            </nav>
+            <div class="header-icons">
+                <button><i class="fas fa-search"></i></button>
+                <button onclick="window.location.href='cart.html'"><i class="fas fa-shopping-bag"></i></button>
+                <button><i class="far fa-user"></i></button>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-checkout-section" style="background-color: var(--bg-cream); position: relative;">
+        <!-- Ambient Glassmorphism Blobs -->
+        <div class="bg-blob blob-1" style="top: 0"></div>
+        <div class="bg-blob blob-2" style="top: 400px; right: 0; left: auto;"></div>
+
+        <div class="container">
+            <div class="section-header" style="text-align: left; margin-bottom: 40px;">
+                <span class="script-text">Almost yours</span>
+                <h1 style="font-size: 3.5rem; color: var(--text-brown);">Your Cart</h1>
+            </div>
+
+            <div class="cart-grid">
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <div class="cart-item">
+                        <div class="cart-item-img">
+                            <img src="assets/bento.png" alt="Pastel Dream Bento">
+                        </div>
+                        <div class="cart-item-info">
+                            <h4>Pastel Dream Bento</h4>
+                            <p>Bento Cakes</p>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button><i class="fas fa-minus"></i></button>
+                            <span>1</span>
+                            <button><i class="fas fa-plus"></i></button>
+                        </div>
+                        <div class="cart-item-price">$25.00</div>
+                        <button class="cart-item-remove"><i class="fas fa-trash-alt"></i></button>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="cart-item-img">
+                            <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&q=80&w=800" alt="Strawberry Cloud">
+                        </div>
+                        <div class="cart-item-info">
+                            <h4>Strawberry Cloud</h4>
+                            <p>Classic Cakes</p>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button><i class="fas fa-minus"></i></button>
+                            <span>1</span>
+                            <button><i class="fas fa-plus"></i></button>
+                        </div>
+                        <div class="cart-item-price">$40.00</div>
+                        <button class="cart-item-remove"><i class="fas fa-trash-alt"></i></button>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span>$65.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span>$5.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax</span>
+                        <span>$3.25</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span>$73.25</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 20px; font-size: 1.1rem; padding: 18px;" onclick="window.location.href='checkout.html'">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; padding-bottom: 0;">
+                <p>&copy; 2026 The Bake Smith Patisserie. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

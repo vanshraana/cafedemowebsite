@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#764652",
+              "on-error": "#ffffff",
+              "surface-bright": "#fdf9ee",
+              "on-secondary-fixed": "#2d150d",
+              "outline": "#837376",
+              "inverse-on-surface": "#f4f1e6",
+              "surface-variant": "#e6e2d8",
+              "on-error-container": "#93000a",
+              "on-tertiary": "#ffffff",
+              "on-primary": "#ffffff",
+              "inverse-surface": "#31312a",
+              "on-secondary-fixed-variant": "#5e3f35",
+              "primary-fixed": "#ffd9e0",
+              "error-container": "#ffdad6",
+              "tertiary-container": "#abd3ae",
+              "on-surface-variant": "#514346",
+              "on-secondary": "#ffffff",
+              "secondary-container": "#fed0c1",
+              "tertiary-fixed": "#c4edc6",
+              "surface-container-highest": "#e6e2d8",
+              "on-tertiary-fixed-variant": "#2b4e32",
+              "on-tertiary-fixed": "#00210b",
+              "secondary-fixed": "#ffdbcf",
+              "surface": "#fdf9ee",
+              "surface-container-lowest": "#ffffff",
+              "secondary": "#79564b",
+              "on-surface": "#1c1c15",
+              "on-tertiary-container": "#385c3f",
+              "primary": "#82505c",
+              "surface-dim": "#dddacf",
+              "tertiary": "#436648",
+              "on-secondary-container": "#79574c",
+              "background": "#fdf9ee",
+              "on-primary-fixed-variant": "#673945",
+              "error": "#ba1a1a",
+              "surface-container": "#f1eee3",
+              "tertiary-fixed-dim": "#a9d0ac",
+              "secondary-fixed-dim": "#e9bdae",
+              "primary-container": "#f8b8c6",
+              "primary-fixed-dim": "#f5b6c3",
+              "outline-variant": "#d5c2c5",
+              "surface-container-high": "#ece8dd",
+              "inverse-primary": "#f5b6c3",
+              "on-primary-fixed": "#340f1a",
+              "surface-container-low": "#f7f3e8",
+              "surface-tint": "#82505c",
+              "on-background": "#1c1c15"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .ambient-glow {
+        box-shadow: 0 40px 60px -10px rgba(28, 28, 21, 0.06);
+      }
+      .signature-gradient {
+        background: linear-gradient(135deg, #82505c 0%, #f8b8c6 100%);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fdf9ee]/80 dark:bg-[#1c1c15]/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-serif font-bold text-[#82505c] dark:text-[#f8b8c6] tracking-tight">
+                The Bake Smith
+            </div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-[#82505c] dark:text-[#f8b8c6] border-b-2 border-[#82505c] pb-1 transition-colors duration-300" href="#">Home</a>
+<a class="text-[#1c1c15]/70 dark:text-[#fdf9ee]/70 font-sans uppercase text-[12px] tracking-widest hover:text-[#82505c] transition-colors duration-300" href="#">Shop</a>
+<a class="text-[#1c1c15]/70 dark:text-[#fdf9ee]/70 font-sans uppercase text-[12px] tracking-widest hover:text-[#82505c] transition-colors duration-300" href="#">Custom Cake</a>
+<a class="text-[#1c1c15]/70 dark:text-[#fdf9ee]/70 font-sans uppercase text-[12px] tracking-widest hover:text-[#82505c] transition-colors duration-300" href="#">Occasions</a>
+<a class="text-[#1c1c15]/70 dark:text-[#fdf9ee]/70 font-sans uppercase text-[12px] tracking-widest hover:text-[#82505c] transition-colors duration-300" href="#">Gallery</a>
+<a class="text-[#1c1c15]/70 dark:text-[#fdf9ee]/70 font-sans uppercase text-[12px] tracking-widest hover:text-[#82505c] transition-colors duration-300" href="#">About</a>
+</div>
+<div class="flex items-center space-x-6 text-[#82505c]">
+<button class="hover:scale-105 transition-transform"><span class="material-symbols-outlined" data-icon="search">search</span></button>
+<button class="hover:scale-105 transition-transform"><span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span></button>
+<button class="hover:scale-105 transition-transform"><span class="material-symbols-outlined" data-icon="person">person</span></button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[1024px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Premium artisanal wedding cake" class="w-full h-full object-cover" data-alt="Close up of a luxury multi-tiered wedding cake with floral decorations" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoOoiotd6k-JA2q9ZQ5Sh2H7cSc7E37SqV8sDEZH7G1mDJROP9CjKxh5QojMt7sNcrHcps0kMFbqpTNCvvRzpsKNdFag_zaMgiJ1FlXY7iuohkKdSGFgvyLMbQMTu7EErS_ObAu5ykg7Kr8An9yppugGZ6xXWFM2QIVIUhllx5Gq_emU3dbHNf1N4wq6Q_2PPfazL-8ch33MqFZfYerTG65BcMvGUgKSgvN2AP7I2xdxix4Kc3667YldPSB1Sq0IU2EezbbrNDgcE"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-12 md:px-24 max-w-4xl">
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-on-surface leading-tight mb-6">
+                    Crafted with Love, <br/><span class="italic text-primary">Designed to Impress</span>
+</h1>
+<p class="font-body text-xl text-on-surface-variant max-w-lg mb-10 leading-relaxed">
+                    Premium cakes for your most special moments. Every creation is a blend of artisanal heritage and contemporary design.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-medium hover:scale-102 transition-all ambient-glow">
+                        Order Now
+                    </button>
+<button class="bg-primary-container text-on-primary-container px-10 py-4 rounded-xl font-medium hover:scale-102 transition-all">
+                        Customize Cake
+                    </button>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-24 px-12 bg-surface">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="text-primary font-sans uppercase tracking-widest text-xs font-bold">The Collection</span>
+<h2 class="font-headline text-4xl mt-2">Signature Masterpieces</h2>
+</div>
+<a class="text-primary font-medium hover:underline underline-offset-8" href="#">View All Cakes</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Product 1 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-lg aspect-[4/5] mb-6">
+<img alt="Strawberry Chantilly Cake" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Gourmet strawberry cream cake with fresh berries on top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5BIR1FhC2gktgKX6r6O4aI6HEEDstAm_RiAGRmEyGkNG24Gv15KBV6TlO1PoGRbp-pye2QeCrFUJYym78nePXc-ebsk_Wgtjk5qptAUnXFNN8CAqMpFQcZHr80zI_IGGf4TisD3NimkeKyHGDmziBZqKO1Xs7XcIjbCytavAy9y6siN-LgL97qmQKPi54TGpjaftA8Cb9l-uCCtA86ojsL2OflNsneJ04Otql70X2C-eI8gppoeFWxp-ziPGh4jKsymgvrR3D_H8"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full text-xs font-bold tracking-widest text-primary">
+                                BESTSELLER
+                            </div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-2xl text-on-surface group-hover:text-primary transition-colors">Strawberry Chantilly</h3>
+<p class="text-on-surface-variant font-body mt-1">Light sponge, Madagascar vanilla cream</p>
+</div>
+<span class="font-headline text-xl text-primary">$65.00</span>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group cursor-pointer md:mt-12">
+<div class="relative overflow-hidden rounded-lg aspect-[4/5] mb-6">
+<img alt="Dark Chocolate Truffle" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Rich multi-layer dark chocolate cake with gold leaf accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGS5JFX658ehwbJB2Hqie3jB7Jh3ykc3VqaJg50m2QFprjsZNhiKcIIfqn_hlYJNd96DM5xxsgP6sLxceYfTdZZMnlAuIQH8OxIP1XL0X6aKZ4_kxNYoBEQSyTu7_HQs58nElVDtCxF7shb3BHs7yO36oYxsS4oXD4K0nVBcoApZdnyl24oI017Qc_aP3PGCOkwWrJB3slaDmaXdZttag9hFsEW1wjFDjQ05yWtysM_-W1ZDYvMpi99NjFjTrHprfhVRSFAFChKzI"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-2xl text-on-surface group-hover:text-primary transition-colors">Midnight Truffle</h3>
+<p class="text-on-surface-variant font-body mt-1">70% Valrhona dark chocolate ganache</p>
+</div>
+<span class="font-headline text-xl text-primary">$72.00</span>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-lg aspect-[4/5] mb-6">
+<img alt="Lemon Zest Ricotta" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Bright yellow lemon glazed cake with citrus slices" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGQCzAzLJyDCw_t0sw0EnAuW0Hepq5LzP2zW0WXoBdXY1YhQrsydTkAbHDwxUILp2LFg4qMTrFhK2fRLZ-vrJKW18zVWaEsh_3a7qjJQyKBgK4QT8zQBy5tZ5zy2fIPI-daNSsmpIsbj61S541u3EgkiQSceTXcflbTQHI9YuVy5iQMW7is6JM5DJiPwXSwrf08IuqnMazMrMCBnMSUymxp4GpiYO1myNKEDLgUgUjjdqUS0y6dyChf0stzF-foFcJ1DRQumPBqok"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-2xl text-on-surface group-hover:text-primary transition-colors">Citrus Blossom</h3>
+<p class="text-on-surface-variant font-body mt-1">Amalfi lemon curd &amp; ricotta base</p>
+</div>
+<span class="font-headline text-xl text-primary">$58.00</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Shop by Occasion -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto px-12 text-center">
+<h2 class="font-headline text-4xl mb-16">Perfect for Every Celebration</h2>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+<a class="group" href="#">
+<div class="w-full aspect-square rounded-full overflow-hidden mb-6 ambient-glow">
+<img alt="Birthday" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up of birthday cake with colorful sprinkles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpQoXWOQUSWlunBeU6_61_Ws8q9KbFdVr7AIpKSGqEvJX-pgc-12i8Sx26R1bKJNuBPMMtuhaJLn4EtMemQLEBoFeEP1GKj7r7mdxkFeSOy__ZkFnR-kq_h3H29U_9druVLRsgAVQ08G6wkjvI09fe_d7QpE-VirUT87v9FVWQQyDR9rMFIYQE7_kpYELfejHZJscpvvzIAHlAZsbRvR5-6E1OsiUIa0lvGKMrWBQOs8XAznoeRyMZ0EvyifNcUoFZDwZufwciVco"/>
+</div>
+<h4 class="font-headline text-xl text-on-surface group-hover:text-primary">Birthday</h4>
+</a>
+<a class="group" href="#">
+<div class="w-full aspect-square rounded-full overflow-hidden mb-6 ambient-glow">
+<img alt="Anniversary" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Elegant anniversary cake with romantic red roses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOyJR5oF7wwScUUM7hKW0VnSu2NwQBRuAIIT7JwGIGKn0LFq2qohHokSKGMZm-W-n9iVjGYFxxNfyamiY8MSJni8b7z_DCpUBVy7e0m739A1VG44FNHjy8tb6fyz_jTa76J77519Dmse2LWOH4DVBFeKSRZRo17uEE2SFPg4c53E5W5mwnwXiDagXrPVmgP4ymD_nUUuewuYsx_b-oxhSm_IV5nexz4AS_FVHot58I4aEDl0m864xRW7IykMhIx88FGmnxtDO6Y50"/>
+</div>
+<h4 class="font-headline text-xl text-on-surface group-hover:text-primary">Anniversary</h4>
+</a>
+<a class="group" href="#">
+<div class="w-full aspect-square rounded-full overflow-hidden mb-6 ambient-glow">
+<img alt="Bento" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Trendy small korean bento cake with cute icing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu5biY3wk8953GOubKQ8NSVD0ZA-fjhq7RIro_FtoL7_aUkpNR6VJOGZK_2ijRpNCZsCe9EXc5vUBc4rCnfwsc1Rr2a9sFMEaZ9h-OnDHeGmk28NCefTUoeF3Y4PdW-gFZvj0-BGj5RGa-JP7h4P3Kt6Euf4OiSYZ7SDUGb6kI3j29BM3kwi0vHXD-2yn6j1uRpEUa5A9MdVc8ObGNOvcscLEDVWqPuqQycrXKZTOxCMqSv51yajRF4RxihfpCoaviV5oWCJItsxw"/>
+</div>
+<h4 class="font-headline text-xl text-on-surface group-hover:text-primary">Bento</h4>
+</a>
+<a class="group" href="#">
+<div class="w-full aspect-square rounded-full overflow-hidden mb-6 ambient-glow">
+<img alt="Wedding" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Grand multi-tier white wedding cake with intricate lace icing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPzUdT8bnp3ROPTjnnnkNLlFxVRfCQJImMMPVthnZa7GJk5Txv8CIDUVZLOJ8Bdy10jG5dx_HTxaoLlZA6lW79drc_KnZ2Ml4TS1BYP1LWEZnw0gd1mPNq6YL4S2ESdBisatai6xsx9Bt_a-yl-U2nzN1phI14z6wZCPXKeyqgkzOH2ukUlSkrA4mxdZUkoWtO7t-c-6uKVT2JqG0GYisnntQ1WH3Y_sb94s8YYfuFWFAeeMXwpV2QmvBbu4Xe9PyPcAJIFTsSaYk"/>
+</div>
+<h4 class="font-headline text-xl text-on-surface group-hover:text-primary">Wedding</h4>
+</a>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-24 px-12 bg-surface">
+<div class="max-container mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 text-center">
+<div class="p-8 rounded-lg">
+<div class="w-16 h-16 bg-primary-container text-primary rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="egg">egg</span>
+</div>
+<h3 class="font-headline text-2xl mb-4">Fresh Ingredients</h3>
+<p class="text-on-surface-variant leading-relaxed">Sourced daily from local organic farms to ensure the highest quality in every bite.</p>
+</div>
+<div class="p-8 rounded-lg bg-surface-container-high/30">
+<div class="w-16 h-16 bg-primary-container text-primary rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="edit_note">edit_note</span>
+</div>
+<h3 class="font-headline text-2xl mb-4">Full Customization</h3>
+<p class="text-on-surface-variant leading-relaxed">Your imagination, our craft. We personalize every detail from flavor to decor.</p>
+</div>
+<div class="p-8 rounded-lg">
+<div class="w-16 h-16 bg-primary-container text-primary rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="local_shipping">local_shipping</span>
+</div>
+<h3 class="font-headline text-2xl mb-4">Same-day Delivery</h3>
+<p class="text-on-surface-variant leading-relaxed">Spontaneous celebrations deserve the best. Freshly delivered to your doorstep.</p>
+</div>
+</div>
+</section>
+<!-- Instagram Feed -->
+<section class="py-12 bg-surface overflow-hidden">
+<div class="px-12 mb-12 flex items-center justify-between">
+<h2 class="font-headline text-3xl italic">Follow our daily bake @TheBakeSmith</h2>
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="photo_camera">photo_camera</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
+<div class="aspect-square relative group overflow-hidden">
+<img alt="IG 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Artisanal pastry display in a rustic bakery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtGva5IRbm3LWy6JsfZUKFPgeT_XdEDymwY_b9w7DJ6TktrR518PUVN3I5rRg_g58AaAhvSs1A0HbYlOKHgutuXo9O8GwR9cBSNuziWz0gWGyQ0pjSuhK_V-HsJ0JV5alP1Mw_1hlNMjOFbnuFZRsirQ8wtYRojaWMGs9T3woSa1hdaqbsCwjXMZfVp5dCMuTgKqT7AWWC83ujFih7ayg6fomSNStJRaMl1v0-7csw4_oah43s-fYkyhSEeBLfK_zzkdM7-O86FQw"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden">
+<img alt="IG 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Baker finishing a cake with frosting swirls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaOOh1BiB5R5MrtXk4UTc0Nbx3glZ4nix65TuMwW2rhBpeULVqoVI4vJGUyEzPAmfCY7VE3b9irKsiNf6as-MFLIEqeJYoKERHZqKhP58DR-TGe_70WN8WrPAfEmb0FlgNsk6dZ7WNZeI16oBFpeijnT02xlEVDHAULhxqwrmJEEuNNYbAEcsFtW8drSuBQiYe6cz4njCEPf-3eSrqQa1fHLJScWvky0oDIYSzIpSEDNEWNPCW6QTDocuoVCgm1F88vfjUWlUwCRU"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden">
+<img alt="IG 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up of chocolate eclairs with gold leaf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDULrSN3cbrlT3KmNzsmmHK0e8BS2ovWIaNunlcP9KIaL1-87k69E2XJyTqo_sDAc0GRnS7hOAY_JtiVlGgdwLFkHvY-i71SRTETJsmBvDsH5BCQBNoCkrDAbkrDBsvqNIvZljDOVmFf2k5BhFwmJimZDJCkOzAI7bYB1b_MtGB6M2S56D7Jb0BSedPDOJNQoGURb6vrmO0lDwOIeuQm8s9apMbxT0bmWx71moQEtUpVpi6ldCWIcR2JChUaPpvM5Wkr2Mayxd6uCs"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden">
+<img alt="IG 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Pastel colored macarons stacked high" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXtFzFRoGCTvh9LziJBlYGCpR7gWBLwvehzATRD8w8EY7N02z-GYzQZwIZMn_KOswe_teuUVDh6t6fa_vhj3g15l_3pNGul3wn6nlDKBMJBn6RM0XJLGaNCtkcoHX5wEJb9teLQpWL5xlZUGxxM8IYIhIBTI2w_RyeDWrnm52pTwnAb_jTiT7WSYo7uQ-j5tmUrSNUGxsXRC5fS3r_8Oqh58shECYx18uN0QvFZzMqdqPM77ZfYWhXn0--4OQb_21goIKPVgO5wkI"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden">
+<img alt="IG 5" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Delicate cupcakes with buttercream flowers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp_DDkBQ4hsyrUxoJALT5A8k-QSSJ_9QXm-XT8GdnfZN6yOTURIXpKWWiRYLJLM11sptKgmW1N42gNjwB_ulbkSwezvLxr7JSULBE6aVKcK2hl6g1FAxTzLRfulo4vggIChOc4z5AdcvWzQEXyoetJpEhysQxMQlDtB6tNm9buETMdCnYp3nBVyn0YEpD-uyd4MUgiBvvvsQ-llgPMWfm2-gyAaX0014JE1bf088giYKAzF353w9LwM9rrWbhmaoRkBV0LZ4DHqi4"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden">
+<img alt="IG 6" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A slice of cake on an elegant china plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB23AryoJceUvA8bno_DZAVv8oMY9d6-bK-YVOWUcKzhVk-z02nTAqaxAwRF85hIbUbC_ED7qzaalLMIHZl50c2sR-zGfsAjHiCkx_CzyGDhdJhFzGROEalKM_ov8cPulVzgQcLb9cnYcP3P4xijS0JPfN240pjoq-tGZ3mZ4KHaLY_0Yr_CenI9NbVndFiha1OlfmNFZg0G3zf7R0E-3Alyxr_hJIDL9D6xUGx4kUiES6cYRrlqqmYlQPvVkdEtjroBqR4uWippCo"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite">favorite</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-6xl mx-auto px-12">
+<div class="text-center mb-16">
+<span class="text-primary font-sans uppercase tracking-widest text-xs font-bold">Kind Words</span>
+<h2 class="font-headline text-4xl mt-2">Love at First Bite</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="bg-surface-container-lowest p-10 rounded-lg ambient-glow">
+<div class="flex text-primary-container mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body text-on-surface mb-8 italic">"The cake was the highlight of our wedding! Not only was it stunningly beautiful, but the flavor was exquisite."</p>
+<div class="font-headline text-lg">Sophia Reynolds</div>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-lg ambient-glow">
+<div class="flex text-primary-container mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body text-on-surface mb-8 italic">"Best dark chocolate cake I've ever had. Ordering the custom birthday cake was so smooth and easy."</p>
+<div class="font-headline text-lg">Marcus Chen</div>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-lg ambient-glow">
+<div class="flex text-primary-container mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body text-on-surface mb-8 italic">"The attention to detail in their custom work is unparalleled. They really brought my vision to life."</p>
+<div class="font-headline text-lg">Eleanor Vance</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="py-20 px-12">
+<div class="max-w-6xl mx-auto rounded-xl bg-primary-container p-16 text-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-64 h-64 bg-white/10 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 right-0 w-64 h-64 bg-primary/5 rounded-full translate-x-1/2 translate-y-1/2"></div>
+<h2 class="font-headline text-4xl md:text-5xl text-on-primary-container mb-6 relative z-10">Ready to make your occasion special?</h2>
+<p class="text-on-primary-container/80 text-xl mb-10 max-w-2xl mx-auto relative z-10">Let us craft a masterpiece that tastes as good as it looks. Your dream cake is just a click away.</p>
+<button class="bg-primary text-on-primary px-12 py-5 rounded-full text-lg font-bold hover:scale-105 transition-transform relative z-10">
+                    Order Now
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-[#f7f3e8] dark:bg-[#1c1c15]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-16 py-20 w-full">
+<div class="md:col-span-1">
+<div class="text-3xl font-serif italic text-[#82505c] mb-6">The Bake Smith</div>
+<p class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 font-sans text-sm max-w-xs">Artisanal excellence in every bite. We combine traditional techniques with modern aesthetics to create unforgettable cakes.</p>
+</div>
+<div>
+<h5 class="text-[#82505c] font-bold mb-6">Experience</h5>
+<ul class="space-y-4">
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Shop All</a></li>
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Wedding Gallery</a></li>
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Custom Orders</a></li>
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Care Instructions</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#82505c] font-bold mb-6">Connect</h5>
+<ul class="space-y-4">
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Instagram</a></li>
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Facebook</a></li>
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Contact Us</a></li>
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Visit Studio</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#82505c] font-bold mb-6">Policy</h5>
+<ul class="space-y-4">
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Privacy Policy</a></li>
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Terms of Service</a></li>
+<li><a class="text-[#1c1c15]/60 dark:text-[#fdf9ee]/60 hover:underline decoration-[#f8b8c6] underline-offset-4 transition-all duration-300" href="#">Shipping Info</a></li>
+</ul>
+</div>
+</div>
+<div class="px-16 py-8 border-t border-primary/10 text-center text-[#1c1c15]/40 dark:text-[#fdf9ee]/40 text-xs">
+            © 2024 The Bake Smith Patisserie. Artisanal Excellence.
+        </div>
+</footer>
+<!-- Sticky WhatsApp FAB -->
+<a class="fixed bottom-10 right-10 z-50 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform" href="#">
+<svg fill="currentColor" height="32" viewbox="0 0 16 16" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93a7.898 7.898 0 0 0-2.327-5.607zM7.994 14.52a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"></path>
+</svg>
+</a>
+</body></html>

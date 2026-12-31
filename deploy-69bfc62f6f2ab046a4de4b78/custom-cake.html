@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Cakes | The Bake Smith</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Page Specific Styles for Form -->
+    <style>
+        /* Inquiry Form */
+        .inquiry-form {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            padding: 50px;
+            border-radius: var(--radius-lg);
+            box-shadow: 0 10px 30px rgba(109, 76, 65, 0.05);
+        }
+
+        .form-row {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-family: var(--font-body);
+            font-weight: 500;
+            color: var(--text-brown);
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(109, 76, 65, 0.2);
+            background: rgba(255, 255, 255, 0.9);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            color: var(--text-brown);
+            transition: var(--transition);
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary-light);
+            box-shadow: 0 0 0 4px rgba(248, 184, 198, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .form-row {
+                flex-direction: column;
+                gap: 24px;
+            }
+            .inquiry-form {
+                padding: 30px 20px;
+            }
+        }
+        
+        .hero-custom {
+            padding-top: 150px;
+            min-height: 80vh;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <i class="fas fa-cookie-bite cookie-spin cookie-loader"></i>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/Logo.png" alt="The Bake Smith">
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="custom-cake.html" class="active">Custom Cake</a>
+                <a href="index.html#occasions">Occasions</a>
+                <a href="index.html#gallery">Gallery</a>
+                <a href="about.html">About</a>
+            </nav>
+
+            <div class="header-icons">
+                <button><i class="fas fa-search"></i></button>
+                <button><i class="fas fa-shopping-bag"></i></button>
+                <button><i class="far fa-user"></i></button>
+            </div>
+
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main style="position: relative; background-color: var(--bg-cream); overflow-x: hidden;">
+
+        <!-- Ambient Glassmorphism Blobs -->
+        <div class="bg-blob blob-1" style="top: -100px;"></div>
+        <div class="bg-blob blob-2" style="top: 800px;"></div>
+        <div class="bg-blob blob-3" style="top: 1800px;"></div>
+
+        <!-- Custom Cakes Hero Section -->
+        <section class="hero-minimal hero-custom">
+            <div class="hero-container-minimal">
+                <!-- Left: Typography -->
+                <div class="hero-text-minimal">
+                    <span class="script-text">Bespoke Creations</span>
+                    <h1>Your Dream<br><i style="color: var(--primary); font-style: italic;">Cake</i></h1>
+                    <p>From sketch to centerpiece, we collaborate with you to design extraordinary custom cakes for weddings, birthdays, and special events. Every creation is an edible work of art.</p>
+                    <div class="hero-btns-minimal">
+                        <a href="#inquiry" class="btn btn-primary" style="padding: 16px 42px;">Request a Quote</a>
+                        <a href="#gallery" class="link-minimal">View Gallery</a>
+                    </div>
+                </div>
+                
+                <!-- Right: Feature Image -->
+                <div class="hero-image-minimal">
+                    <div class="hero-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&q=80&w=800" alt="Beautiful Custom Cake">
+                    </div>
+                    <div class="hero-badge" style="bottom: 30px; left: -20px;">
+                        <div class="badge-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <div class="badge-text">
+                            <strong>Custom Design</strong>
+                            <span>Tailored to You</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="section" style="background: rgba(248, 184, 198, 0.05);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">The Process</span>
+                    <h2>How It Works</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-comments"></i></div>
+                        <h3>1. Consultation</h3>
+                        <p>Share your vision, theme, and flavor preferences with our expert bakers.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3>2. Design & Tasting</h3>
+                        <p>We'll sketch out your dream cake and you can sample our delicious cake flavors.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-birthday-cake"></i></div>
+                        <h3>3. Bake & Deliver</h3>
+                        <p>We bake with love, assemble with care, and deliver to your venue beautifully.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery of Custom Cakes -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">Inspiration</span>
+                    <h2>Custom Masterpieces</h2>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&q=80&w=800" alt="Tiered Wedding Cake">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Floral Tiered Wedding</h3>
+                            <p style="color: var(--text-light); font-size: 0.95rem; margin-bottom: 15px;">Elegant floral arrangements with gold leaf accents. Customizable tiers.</p>
+                            <span class="product-price">Starting from $300</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=800" alt="Chocolate Custom Cake">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Decadent Chocolate Theme</h3>
+                            <p style="color: var(--text-light); font-size: 0.95rem; margin-bottom: 15px;">Rich double chocolate tiers, customized for adults' birthdays.</p>
+                            <span class="product-price">Starting from $150</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1557308536-ee471ef2c390?auto=format&fit=crop&q=80&w=800" alt="Kids Birthday Cake">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Whimsical Kids Birthday</h3>
+                            <p style="color: var(--text-light); font-size: 0.95rem; margin-bottom: 15px;">Fun, colorful themes featuring 3D fondant characters.</p>
+                            <span class="product-price">Starting from $120</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inquiry Form -->
+        <section class="section" id="inquiry">
+            <div class="container" style="max-width: 800px;">
+                <div class="section-header">
+                    <span class="script-text">Get in Touch</span>
+                    <h2>Request a Quote</h2>
+                    <p style="margin-top: 15px; color: var(--text-light);">Fill out the form below and our team will get back to you within 24 hours to discuss your custom creation.</p>
+                </div>
+                
+                <form class="inquiry-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you for your inquiry! We will contact you soon.');">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="Jane Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="jane@example.com">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Event Date</label>
+                            <input type="date" id="date">
+                        </div>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 24px;">
+                        <label for="type">Event Type</label>
+                        <input type="text" id="type" placeholder="Wedding, Birthday, Anniversary...">
+                    </div>
+                    <div class="form-group">
+                        <label for="details">Design Details & Theme</label>
+                        <textarea id="details" rows="5" placeholder="Tell us about the occasion, number of guests, style, and flavor ideas..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 18px; font-size: 1.1rem; margin-top: 20px;">Submit Inquiry <i class="fas fa-paper-plane" style="margin-left: 8px;"></i></button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="assets/Logo.png" alt="The Bake Smith" class="footer-logo">
+                        <p>Crafting premium aesthetics and unforgettable flavors. Your favorite neighborhood patisserie.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html#home">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="custom-cake.html">Custom Cakes</a></li>
+                            <li><a href="about.html">Our Story</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#shipping">Delivery Policy</a></li>
+                            <li><a href="#refund">Refund Policy</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <ul style="opacity: 0.8; line-height: 2;">
+                            <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> The bake smith, Sector 14, Sonipat</li>
+                            <li><i class="fas fa-phone" style="margin-right: 8px;"></i> +91234567890</li>
+                            <li><i class="fas fa-envelope" style="margin-right: 8px;"></i> hello@thebakesmith.com</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 The Bake Smith Patisserie. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- WhatsApp Sticky Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

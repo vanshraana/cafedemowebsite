@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bake Smith Patisserie | Premium Bakery</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="cookie-loader">
+            <div class="cookie-spin">
+                <i class="fas fa-cookie-bite"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/Logo.png" alt="The Bake Smith">
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="custom-cake.html">Custom Cake</a>
+                <!-- <a href="#occasions">Occasions</a> -->
+                <a href="#gallery">Gallery</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-icons">
+                <button><i class="fas fa-search"></i></button>
+                <button onclick="window.location.href='cart.html'"><i class="fas fa-shopping-bag"></i></button>
+                <button><i class="far fa-user"></i></button>
+            </div>
+
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Minimal Sexy Hero Section -->
+    <section id="home" class="hero-minimal">
+        <div class="hero-container-minimal">
+            <!-- Left: Typography -->
+            <div class="hero-text-minimal">
+                <span class="script-text">The Bake Smith</span>
+                <h1>Artisanal<br><i style="color: var(--primary); font-style: italic;">Perfection</i></h1>
+                <p>Experience culinary artistry with every bite. We craft bespoke cakes and delicate pastries using the
+                    world's finest ingredients.</p>
+                <div class="hero-btns-minimal">
+                    <a href="shop.html" class="btn btn-primary" style="padding: 16px 42px;">Shop Collection</a>
+                    <a href="custom-cake.html" class="link-minimal">Custom Orders</a>
+                </div>
+            </div>
+
+            <!-- Right: Feature Image -->
+            <div class="hero-image-minimal">
+                <div class="hero-image-wrapper">
+                    <img src="assets/Screenshot 2026-03-22 at 3.57.10 PM.png" alt="Decadent Dark Chocolate Cake">
+                </div>
+                <div class="hero-badge">
+                    <div class="badge-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="badge-text">
+                        <strong>Award Winning</strong>
+                        <span>Patisserie Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Wrapper -->
+    <main style="position: relative; background-color: var(--bg-cream); overflow-x: hidden;">
+
+        <!-- Ambient Glassmorphism Blobs -->
+        <div class="bg-blob blob-1"></div>
+        <div class="bg-blob blob-2"></div>
+        <div class="bg-blob blob-3"></div>
+
+        <!-- Decorative Floating Donut -->
+        <img src="donut.png" alt="" class="floating-donut" aria-hidden="true">
+
+        <!-- Why Choose Us -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">Our Promise</span>
+                    <h2>Why Choose Us</h2>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                        <h3>Fresh Ingredients</h3>
+                        <p>We source only the finest, premium ingredients to ensure every bite is an exquisite
+                            experience.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-paint-brush"></i></div>
+                        <h3>Customization</h3>
+                        <p>Your dream cake brought to life. We specialize in bespoke designs tailored to your unique
+                            vision.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+                        <h3>Same-Day Delivery</h3>
+                        <p>Forgot to order? Worry not! We offer express delivery options to make sure your celebration
+                            happens.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Locate Us -->
+        <section id="locations" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">Visit Us</span>
+                    <h2>Our Stores</h2>
+                </div>
+
+                <div class="locations-minimal">
+                    <div class="location-item">
+                        <div class="location-img-wrap">
+                            <img src="Sonipat.png" alt="Sonipat Store">
+                        </div>
+                        <div class="location-info">
+                            <h3>Sonipat</h3>
+                            <p>Our flagship patisserie</p>
+                            <a href="#" class="link-minimal">Get Directions</a>
+                        </div>
+                    </div>
+
+                    <div class="location-item">
+                        <div class="location-img-wrap">
+                            <img src="kundli.png" alt="Kundli Store">
+                        </div>
+                        <div class="location-info">
+                            <h3>Kundli</h3>
+                            <p>Modern cafe experience</p>
+                            <a href="#" class="link-minimal">Get Directions</a>
+                        </div>
+                    </div>
+
+                    <div class="location-item">
+                        <div class="location-img-wrap">
+                            <img src="rohtak.png" alt="Rohtak Store">
+                        </div>
+                        <div class="location-info">
+                            <h3>Rohtak</h3>
+                            <p>Cozy dessert studio</p>
+                            <a href="#" class="link-minimal">Get Directions</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="shop" class="section" style="background: rgba(248, 184, 198, 0.05);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">Sweet Treats</span>
+                    <h2>Featured Cakes</h2>
+                </div>
+
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <span class="product-badge">Bestseller</span>
+                            <img src="assets/bento.png" alt="Aesthetic Bento Cake">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Bento Cakes</span>
+                            <h3 class="product-title">Pastel Dream Bento</h3>
+                            <div class="product-bottom">
+                                <span class="product-price">$25.00</span>
+                                <button class="add-to-cart"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="assets/wedding.png" alt="Elegant Wedding Cake">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Wedding</span>
+                            <h3 class="product-title">Floral Elegance Tier</h3>
+                            <div class="product-bottom">
+                                <span class="product-price">Custom</span>
+                                <button class="add-to-cart"><i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=800"
+                                alt="Chocolate Hazelnut">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Classic Cakes</span>
+                            <h3 class="product-title">Rich Dark Truffle</h3>
+                            <div class="product-bottom">
+                                <span class="product-price">$45.00</span>
+                                <button class="add-to-cart"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#all-products" class="btn btn-secondary">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop By Occasion -->
+        <section id="occasions" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">Celebrate With Us</span>
+                    <h2>Shop By Occasion</h2>
+                </div>
+
+                <div class="occasion-zigzag">
+                    <!-- Birthday -->
+                    <div class="zigzag-row">
+                        <div class="zigzag-image">
+                            <img src="assets/birthday.png" alt="Birthday Cakes">
+                        </div>
+                        <div class="zigzag-content">
+                            <span class="script-text">Make a wish</span>
+                            <h3>Birthday Cakes</h3>
+                            <p>Celebrate another wonderful year with our extraordinary birthday creations. From
+                                whimsical styles to sophisticated chocolate flavors, every cake is a personalized
+                                masterpiece baked to put a smile on your face.</p>
+                            <ul class="zigzag-features">
+                                <li><i class="fas fa-check"></i> Custom messages & toppers</li>
+                                <li><i class="fas fa-check"></i> Light, fluffy, & fresh ingredients</li>
+                            </ul>
+                            <a href="#shop" class="btn btn-primary">Shop Birthdays</a>
+                        </div>
+                    </div>
+
+                    <!-- Anniversary -->
+                    <div class="zigzag-row reverse">
+                        <div class="zigzag-image">
+                            <img src="assets/wedding.png" alt="Anniversary Cakes">
+                        </div>
+                        <div class="zigzag-content">
+                            <span class="script-text">Forever yours</span>
+                            <h3>Anniversaries</h3>
+                            <p>Mark your special moments with elegance. Our anniversary cakes are crafted with romantic
+                                details, premium ingredients, and exquisite flavors to perfectly honor your journey
+                                together.</p>
+                            <ul class="zigzag-features">
+                                <li><i class="fas fa-check"></i> Elegant floral and gold leaf designs</li>
+                                <li><i class="fas fa-check"></i> Rich, luxurious flavor profiles</li>
+                            </ul>
+                            <a href="#shop" class="btn btn-secondary">Shop Anniversaries</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">Sweet Words</span>
+                    <h2>Client Love</h2>
+                </div>
+
+                <div class="product-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The most beautiful and delicious cake I have ever ordered. The
+                            attention to detail is just unmatched. Absolute perfection!"</p>
+                        <div class="testimonial-author">
+                            <h4>Sarah Jenkins</h4>
+                            <span>Wedding Client</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Ordered a custom bento cake for my best friend's birthday and she
+                            loved
+                            it! It looked incredibly aesthetic and tasted heavenly."</p>
+                        <div class="testimonial-author">
+                            <h4>Emily R.</h4>
+                            <span>Birthday Order</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">"The Bake Smith is my go-to patisserie. The quality of ingredients
+                            really shines through. Highly recommended to everyone!"</p>
+                        <div class="testimonial-author">
+                            <h4>Michael T.</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Feed -->
+        <section class="section" style="padding-bottom: 0;">
+            <div class="section-header" style="margin-bottom: 40px;">
+                <span class="script-text">Follow Us</span>
+                <h2 style="font-size: 2rem;">@thebakesmith</h2>
+            </div>
+
+            <div style="display: flex; width: 100%; overflow: hidden;">
+                <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&q=80&w=400"
+                    style="width: 25%; aspect-ratio: 1; object-fit: cover; transition: transform 0.3s;" alt="Insta">
+                <img src="https://images.unsplash.com/photo-1559620192-032c4bc4674e?auto=format&fit=crop&q=80&w=400"
+                    style="width: 25%; aspect-ratio: 1; object-fit: cover; transition: transform 0.3s;" alt="Insta">
+                <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&q=80&w=400"
+                    style="width: 25%; aspect-ratio: 1; object-fit: cover; transition: transform 0.3s;" alt="Insta">
+                <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?auto=format&fit=crop&q=80&w=400"
+                    style="width: 25%; aspect-ratio: 1; object-fit: cover; transition: transform 0.3s;" alt="Insta">
+            </div>
+        </section>
+
+        <!-- Integrated CTA & Map Banner -->
+        <section class="section" style="padding-bottom: 80px;">
+            <div class="container">
+                <div class="integrated-cta">
+                    <div class="cta-text">
+                        <h2>Ready to taste the magic?</h2>
+                        <p>Let us make your next celebration unforgettably sweet.</p>
+                        <a href="contact.html" class="btn btn-primary">Contact Us Now</a>
+                    </div>
+                    <div class="cta-map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=The+Bake+Smith,+Sector+14,+Sonipat&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="assets/Logo.png" alt="The Bake Smith" class="footer-logo">
+                        <p>Crafting premium aesthetics and unforgettable flavors. Your favorite neighborhood patisserie.
+                        </p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#shop">Shop</a></li>
+                            <li><a href="custom-cake.html">Custom Cakes</a></li>
+                            <li><a href="about.html">Our Story</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#shipping">Delivery Policy</a></li>
+                            <li><a href="#refund">Refund Policy</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <ul style="opacity: 0.8; line-height: 2;">
+                            <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> The bake smith, Sector
+                                14,
+                                Sonipat</li>
+                            <li><i class="fas fa-phone" style="margin-right: 8px;"></i> +91234567890</li>
+                            <li><i class="fas fa-envelope" style="margin-right: 8px;"></i> hello@thebakesmith.com</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 The Bake Smith Patisserie. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- WhatsApp Sticky Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

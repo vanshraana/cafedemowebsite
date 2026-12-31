@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | The Bake Smith Patisserie</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .facts-table-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: var(--radius-md);
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(109, 76, 65, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+        .facts-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            text-align: left;
+        }
+        .facts-table th, .facts-table td {
+            padding: 20px;
+            border-bottom: 1px solid rgba(123, 79, 85, 0.1);
+        }
+        .facts-table tr:last-child th, .facts-table tr:last-child td {
+            border-bottom: none;
+        }
+        .facts-table th {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            color: var(--primary-dark);
+            width: 35%;
+        }
+        .facts-table td {
+            color: var(--text-brown);
+            font-size: 1.1rem;
+        }
+        @media (max-width: 768px) {
+            .facts-table-container { padding: 20px; }
+            .facts-table th, .facts-table td { padding: 15px 10px; display: block; width: 100%; }
+            .facts-table th { padding-bottom: 5px; border-bottom: none; }
+        }
+        /* About specific hero */
+        .hero-about {
+            min-height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 100px;
+            background: linear-gradient(to bottom, rgba(248, 184, 198, 0.1), var(--bg-cream));
+        }
+        .hero-about-content {
+            animation: fadeInUp 1s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+        }
+        .hero-about-content h1 {
+            font-size: 4.5rem;
+            margin-bottom: 20px;
+            color: var(--text-brown);
+            font-weight: 500;
+        }
+        @media (max-width: 768px) {
+            .hero-about-content h1 { font-size: 3.2rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/Logo.png" alt="The Bake Smith">
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="custom-cake.html">Custom Cake</a>
+                <a href="index.html#occasions">Occasions</a>
+                <a href="index.html#gallery">Gallery</a>
+                <a href="about.html" class="active">About</a>
+            </nav>
+
+            <div class="header-icons">
+                <button><i class="fas fa-search"></i></button>
+                <button onclick="window.location.href='cart.html'"><i class="fas fa-shopping-bag"></i></button>
+                <button><i class="far fa-user"></i></button>
+            </div>
+
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Wrapper -->
+    <main style="position: relative; background-color: var(--bg-cream); overflow-x: hidden;">
+
+        <!-- Ambient Glassmorphism Blobs -->
+        <div class="bg-blob blob-1"></div>
+        <div class="bg-blob blob-2"></div>
+        <div class="bg-blob blob-3"></div>
+
+        <!-- Hero Section -->
+        <section class="hero-about">
+            <div class="container hero-about-content">
+                <span class="script-text">Our Story</span>
+                <h1>Crafting Luxury</h1>
+                <p style="max-width: 600px; margin: 0 auto; font-size: 1.2rem; color: var(--text-light); line-height: 1.8;">
+                    Welcome to The Bake Smith, a premium patisserie and cafe where every creation is treated as a masterpiece.
+                </p>
+            </div>
+        </section>
+
+        <!-- Brand Philosophy & Mission -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">Our Mission</span>
+                    <h2>Brand Philosophy</h2>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-palette"></i></div>
+                        <h3>Artistry & Precision</h3>
+                        <p>Every product is treated as a piece of art, focusing on high-end presentation and "Instagrammable" aesthetics.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-crown"></i></div>
+                        <h3>Premium Ingredients</h3>
+                        <p>We emphasize using high-quality components, like Belgian chocolate and fresh fruit, ensuring a refined taste.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-calendar-alt"></i></div>
+                        <h3>Freshness Commitment</h3>
+                        <p>A "made fresh daily" policy where products are baked to order or displayed same-day to maintain flavor integrity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Identity / ZigZag Format -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">The Journey</span>
+                    <h2>Core Identity</h2>
+                </div>
+                
+                <div class="occasion-zigzag">
+                    <!-- Establishment -->
+                    <div class="zigzag-row">
+                        <div class="zigzag-image">
+                            <!-- Using a placeholder cafe image from unsplash -->
+                            <img src="https://images.unsplash.com/photo-1557308536-ee471ef2c390?auto=format&fit=crop&q=80&w=800" alt="Cafe Interior">
+                        </div>
+                        <div class="zigzag-content">
+                            <span class="script-text">8 Years of Excellence</span>
+                            <h3>Establishment</h3>
+                            <p>Active for approximately 8 years, we have evolved from a local bakery into a specialized patisserie known for trend-setting items like Boba Tea and Biscoff Cheesecakes.</p>
+                            <a href="shop.html" class="btn btn-primary" style="margin-top: 15px;">Explore Sweets</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Business Model -->
+                    <div class="zigzag-row reverse">
+                        <div class="zigzag-image">
+                            <!-- Using a placeholder cafe experience image -->
+                            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800" alt="Cafe Experience">
+                        </div>
+                        <div class="zigzag-content">
+                            <span class="script-text">Serving You</span>
+                            <h3>Business Model</h3>
+                            <p>We operate as a Trader-Retailer, providing an extraordinary experience through both our welcoming walk-in cafes and fulfilling high-volume custom orders for large events.</p>
+                            <a href="#locations" class="btn btn-secondary" style="margin-top: 15px;">Find A Store</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Specialization -->
+                    <div class="zigzag-row">
+                        <div class="zigzag-image">
+                            <!-- Reusing the wedding asset for specialization -->
+                            <img src="assets/wedding.png" alt="Custom Wedding Cake">
+                        </div>
+                        <div class="zigzag-content">
+                            <span class="script-text">Bespoke Creations</span>
+                            <h3>Specialization</h3>
+                            <p>While we offer an array of standard bakery items like fresh breads and buns, our true identity is heavily anchored in bespoke wedding masterpieces and sophisticated birthday creations.</p>
+                            <a href="custom-cake.html" class="btn btn-primary" style="margin-top: 15px;">Custom Orders</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Values -->
+        <section class="section" style="background: rgba(248, 184, 198, 0.05);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">What Drives Us</span>
+                    <h2>Key Values</h2>
+                </div>
+
+                <div class="product-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+                    <div class="feature-card" style="box-shadow: none; border: 1px solid rgba(123, 79, 85, 0.1); background: var(--white); text-align: center;">
+                        <div class="feature-icon" style="background: none; border: 2px solid var(--primary-light);"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Innovation</h3>
+                        <p style="color: var(--text-light);">Early adopters of global trends in the Haryana region, bringing authentic Popping and Milk Boba to our local community.</p>
+                    </div>
+
+                    <div class="feature-card" style="box-shadow: none; border: 1px solid rgba(123, 79, 85, 0.1); background: var(--white); text-align: center;">
+                        <div class="feature-icon" style="background: none; border: 2px solid var(--primary-light);"><i class="fas fa-magic"></i></div>
+                        <h3>Customization</h3>
+                        <p style="color: var(--text-light);">The ability to customize any product to your specific aesthetic or dietary needs, including specialized sugar-free options.</p>
+                    </div>
+
+                    <div class="feature-card" style="box-shadow: none; border: 1px solid rgba(123, 79, 85, 0.1); background: var(--white); text-align: center;">
+                        <div class="feature-icon" style="background: none; border: 2px solid var(--primary-light);"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3>Community Destination</h3>
+                        <p style="color: var(--text-light);">Our locations in Sector 14 and Rodeo Drive Mall are not just shops, but destinations for food lovers seeking a premium atmosphere.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Facts Table -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="script-text">At a Glance</span>
+                    <h2>Quick Facts</h2>
+                </div>
+                
+                <div class="facts-table-container">
+                    <table class="facts-table">
+                        <tbody>
+                            <tr>
+                                <th>Official Name</th>
+                                <td>The Bake Smith / The Bakesmith Patisserie</td>
+                            </tr>
+                            <tr>
+                                <th>Primary Focus</th>
+                                <td>Luxury Custom Cakes &amp; Global Beverages</td>
+                            </tr>
+                            <tr>
+                                <th>Experience</th>
+                                <td>~8 Years in the industry</td>
+                            </tr>
+                            <tr>
+                                <th>Service Area</th>
+                                <td>Sonipat (Sec 14 &amp; Sonepat Rd), Kundli (Rodeo Drive), and Rohtak</td>
+                            </tr>
+                            <tr>
+                                <th>Unique Selling Proposition</th>
+                                <td>Aesthetic presentation &amp; specialized "Cake Shakes"</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="cta-banner">
+            <div class="container">
+                <h2>Ready to taste the magic?</h2>
+                <p>Let us make your next celebration unforgettably sweet.</p>
+                <a href="shop.html" class="btn btn-secondary">Order Now</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="assets/Logo.png" alt="The Bake Smith" class="footer-logo">
+                        <p>Crafting premium aesthetics and unforgettable flavors. Your favorite neighborhood patisserie.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="custom-cake.html">Custom Cakes</a></li>
+                            <li><a href="about.html">Our Story</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#shipping">Delivery Policy</a></li>
+                            <li><a href="#refund">Refund Policy</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <ul style="opacity: 0.8; line-height: 2;">
+                            <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> The bake smith, Sector 14, Sonipat</li>
+                            <li><i class="fas fa-phone" style="margin-right: 8px;"></i> +91234567890</li>
+                            <li><i class="fas fa-envelope" style="margin-right: 8px;"></i> hello@thebakesmith.com</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 The Bake Smith Patisserie. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- WhatsApp Sticky Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

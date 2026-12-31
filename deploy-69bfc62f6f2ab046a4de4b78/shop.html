@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | The Bake Smith</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="cookie-loader">
+            <div class="cookie-spin">
+                <i class="fas fa-cookie-bite"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/Logo.png" alt="The Bake Smith">
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="custom-cake.html">Custom Cake</a>
+                <a href="index.html#occasions">Occasions</a>
+                <a href="index.html#gallery">Gallery</a>
+                <a href="about.html">About</a>
+            </nav>
+
+            <div class="header-icons">
+                <button><i class="fas fa-search"></i></button>
+                <button onclick="window.location.href='cart.html'"><i class="fas fa-shopping-bag"></i></button>
+                <button><i class="far fa-user"></i></button>
+            </div>
+
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main style="position: relative; background-color: var(--bg-cream); overflow-x: hidden; padding-top: 110px;">
+
+        <!-- Ambient Glassmorphism Blobs -->
+        <div class="bg-blob blob-1" style="top: 0"></div>
+        <div class="bg-blob blob-2" style="top: 600px"></div>
+
+        <!-- Shop Header -->
+        <section class="section" style="padding-top: 60px; padding-bottom: 40px;">
+            <div class="container">
+                <div class="section-header" style="margin-bottom: 40px;">
+                    <span class="script-text">Discover</span>
+                    <h1 style="font-size: 3.5rem; color: var(--text-brown); margin-top: 10px;">Our Collection</h1>
+                    <p style="color: var(--text-light); max-width: 600px; margin: 20px auto 0;">Delight in our handcrafted selection of premium cakes, pastries, and treats, baked fresh for every order.</p>
+                </div>
+
+                <!-- Filters -->
+                <div class="shop-filters">
+                    <button class="filter-btn active" data-filter="all">All Treats</button>
+                    <button class="filter-btn" data-filter="bento">Bento Cakes</button>
+                    <button class="filter-btn" data-filter="wedding">Wedding</button>
+                    <button class="filter-btn" data-filter="classic">Classic Cakes</button>
+                    <button class="filter-btn" data-filter="pastries">Pastries</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section class="section" style="padding-top: 0; padding-bottom: 100px;">
+            <div class="container">
+                <div class="product-grid" id="shop-grid">
+                    <!-- Products -->
+                    <div class="product-card" data-category="bento">
+                        <div class="product-img">
+                            <span class="product-badge">Bestseller</span>
+                            <img src="assets/bento.png" alt="Aesthetic Bento Cake">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Bento Cakes</span>
+                            <h3 class="product-title">Pastel Dream Bento</h3>
+                            <div class="product-bottom">
+                                <span class="product-price">$25.00</span>
+                                <button class="add-to-cart"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="wedding">
+                        <div class="product-img">
+                            <img src="assets/wedding.png" alt="Floral Elegance Tier">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Wedding</span>
+                            <h3 class="product-title">Floral Elegance Tier</h3>
+                            <div class="product-bottom">
+                                <span class="product-price">Custom</span>
+                                <button class="add-to-cart"><i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="classic">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=800"
+                                alt="Chocolate Hazelnut">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Classic Cakes</span>
+                            <h3 class="product-title">Rich Dark Truffle</h3>
+                            <div class="product-bottom">
+                                <span class="product-price">$45.00</span>
+                                <button class="add-to-cart"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="bento">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&q=80&w=800"
+                                alt="Vintage Heart Cake">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Bento Cakes</span>
+                            <h3 class="product-title">Vintage Heart Cake</h3>
+                            <div class="product-bottom">
+                                <span class="product-price">$30.00</span>
+                                <button class="add-to-cart"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="pastries">
+                        <div class="product-img">
+                            <span class="product-badge" style="background: var(--primary); color: white;">New</span>
+                            <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&q=80&w=800"
+                                alt="Macarons Box">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Pastries</span>
+                            <h3 class="product-title">Parisian Macarons Box</h3>
+                            <div class="product-bottom">
+                                <span class="product-price">$22.00</span>
+                                <button class="add-to-cart"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="classic">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&q=80&w=800"
+                                alt="Strawberry Shortcake">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Classic Cakes</span>
+                            <h3 class="product-title">Strawberry Cloud</h3>
+                            <div class="product-bottom">
+                                <span class="product-price">$40.00</span>
+                                <button class="add-to-cart"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="assets/Logo.png" alt="The Bake Smith" class="footer-logo">
+                        <p>Crafting premium aesthetics and unforgettable flavors. Your favorite neighborhood patisserie.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html#home">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="custom-cake.html">Custom Cakes</a></li>
+                            <li><a href="about.html">Our Story</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#shipping">Delivery Policy</a></li>
+                            <li><a href="#refund">Refund Policy</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <ul style="opacity: 0.8; line-height: 2;">
+                            <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> The bake smith, Sector 14, Sonipat</li>
+                            <li><i class="fas fa-phone" style="margin-right: 8px;"></i> +91234567890</li>
+                            <li><i class="fas fa-envelope" style="margin-right: 8px;"></i> hello@thebakesmith.com</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 The Bake Smith Patisserie. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- WhatsApp Sticky Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
